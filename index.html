@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css">
+  <title>Lapak Warga</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- NAV -->
+  <nav>
+    <h3 class="logo">Lapak Warga</h3>
+
+    <div class="nav-center" id="navMenu">
+      <a href="#home" class="active">Home</a>
+      <a href="#menu">Produk</a>
+      <a href="#contact">Kontak</a>
+    </div>
+
+    <div class="nav-right">
+      <button class="btn-primary" onclick="join()">Gabung</button>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </div>
+  </nav>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <h2>☕ Lapak Warga</h2>
+      <small>Dashboard UMKM</small>
+    </div>
+
+
+
+    <div class="sidebar-menu">
+      <p class="menu-title">MENU</p>
+
+      <a onclick="go('home')"><span>🏠</span> Dashboard</a>
+      <a onclick="go('menu')"><span>🛍️</span> Produk</a>
+      <a onclick="go('services')"><span>📦</span> Layanan</a>
+      <a onclick="go('contact')"><span>📞</span> Kontak</a>
+    </div>
+
+    <div class="sidebar-footer">
+      <button class="btn-primary" onclick="join()">
+        + Gabung UMKM
+      </button>
+    </div>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+    <!-- TOPBAR -->
+    <div class="topbar">
+      <span class="menu-btn" onclick="toggleSidebar()">☰</span>
+      <h3>Dashboard UMKM</h3>
+    </div>
+
+    <!-- HERO -->
+    <section class="section hero" id="home">
+      <h1>UMKM Digital Platform 🚀</h1>
+      <p>Jualan lebih mudah, cepat, dan luas</p>
+      <button onclick="go('menu')">Mulai Belanja</button>
+    </section>
+
+    <!-- STATS -->
+    <section class="section stats">
+      <section class="section stats">
+        <h2>Dipercaya Banyak Orang</h2>
+        <p class="section-sub">Perkembangan UMKM di platform kami</p>
+
+        <div class="stats-bg">
+          <div class="bg-row left" id="bg1"></div>
+          <div class="bg-row right" id="bg2"></div>
+        </div>
+
+        <div class="stats-box">
+          <div>
+            <h1>50+</h1>
+            <p>UMKM</p>
+          </div>
+          <div>
+            <h1>200+</h1>
+            <p>Produk</p>
+          </div>
+          <div>
+            <h1>1000+</h1>
+            <p>User</p>
+          </div>
+        </div>
+
+        <div class="chart">
+          <div class="bar">
+            <span style="height: 70%"></span>
+            <p>Jan</p>
+          </div>
+          <div class="bar">
+            <span style="height: 90%"></span>
+            <p>Feb</p>
+          </div>
+          <div class="bar">
+            <span style="height: 60%"></span>
+            <p>Mar</p>
+          </div>
+          <div class="bar">
+            <span style="height: 100%"></span>
+            <p>Apr</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section features">
+      <h2>Kenapa Pilih Kami?</h2>
+      <div class="service-grid">
+        <div class="service">📦 Titip Jual<br /><small>Jual produk tanpa ribet</small></div>
+        <div class="service">🚚 Antar Cepat<br /><small>Delivery lokal</small></div>
+        <div class="service">📢 Promosi Digital<br /><small>Naikkan exposure</small></div>
+        <div class="service">💳 Pembayaran Mudah<br /><small>Transfer / COD</small></div>
+        <div class="service">📊 Analitik Penjualan<br /><small>Data penjualan</small></div>
+        <div class="service">🛍️ Branding UMKM<br /><small>Bikin brand lo naik</small></div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services">
+      <h2>Layanan Kami</h2>
+      <p class="section-sub">Solusi lengkap untuk bantu UMKM berkembang</p>
+
+      <div class="service-grid">
+        <div class="service"><i>📦</i>
+          <h4>Titip Jual</h4><small>Jual produk tanpa ribet</small>
+        </div>
+        <div class="service"><i>🚚</i>
+          <h4>Delivery Lokal</h4><small>Antar cepat area sekitar</small>
+        </div>
+        <div class="service"><i>📢</i>
+          <h4>Promosi Digital</h4><small>Boost produk ke lebih banyak orang</small>
+        </div>
+        <div class="service"><i>💳</i>
+          <h4>Pembayaran Mudah</h4><small>Transfer, QRIS, COD</small>
+        </div>
+        <div class="service"><i>📊</i>
+          <h4>Analitik Penjualan</h4><small>Lihat performa produk</small>
+        </div>
+        <div class="service"><i>🛍️</i>
+          <h4>Branding UMKM</h4><small>Bikin brand makin dikenal</small>
+        </div>
+        <div class="service"><i>📸</i>
+          <h4>Foto Produk</h4><small>Foto biar lebih menarik</small>
+        </div>
+        <div class="service"><i>🎨</i>
+          <h4>Desain Konten</h4><small>Poster & feed IG</small>
+        </div>
+        <div class="service"><i>🌐</i>
+          <h4>Pembuatan Website</h4><small>Bikin toko online sendiri</small>
+        </div>
+        <div class="service"><i>📦</i>
+          <h4>Manajemen Stok</h4><small>Kontrol barang masuk keluar</small>
+        </div>
+        <div class="service"><i>🤝</i>
+          <h4>Kolaborasi UMKM</h4><small>Kerjasama antar pelaku</small>
+        </div>
+        <div class="service"><i>📍</i>
+          <h4>Lokasi & Maps</h4><small>Customer bisa lihat toko langsung</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="section menu reveal" id="menu">
+      <h2>Produk Pilihan 🔥</h2>
+      <p class="section-sub">Rekomendasi terbaik dari UMKM lokal</p>
+
+
+      <div class="product-wrapper">
+        <div class="row row-left" id="row1"></div>
+        <div class="row row-right" id="row2"></div>
+        <div class="row row-left" id="row3"></div>
+        <div class="row row-right" id="row4"></div>
+      </div>
+
+<!-- FLOAT CART BUTTON -->
+<div class="cart-float" onclick="toggleCart()">🛒</div>
+
+<!-- CART PANEL -->
+<div class="cart-panel" id="cartPanel">
+  <div class="cart-header">
+    <h3>Keranjang</h3>
+    <span onclick="toggleCart()">✖</span>
+  </div>
+
+  <div id="cartItems"></div>
+
+  <p id="total">Total: Rp 0</p>
+  <button onclick="checkout()">Checkout</button>
+</div>
+
+<!-- OVERLAY -->
+<div class="overlay" id="overlay" onclick="toggleCart()"></div>
+    </section>
+
+    <!-- TESTIMONI -->
+    <section class="section testi">
+      <h2>Testimoni</h2>
+      <div class="testi-box">
+        "Sejak jualan di sini, omset naik!" - UMKM Lokal
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta">
+      <h2>Gabung Sekarang</h2>
+      <p>Mulai bisnis digital hari ini</p>
+      <button onclick="join()">Daftar UMKM</button>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <h2>Lapak Warga</h2>
+          <p>
+            Platform digital untuk membantu UMKM naik kelas 🚀
+            Jualan lebih mudah, cepat, dan menjangkau lebih luas.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Menu</h4>
+          <a onclick="go('home')">Home</a>
+          <a onclick="go('menu')">Produk</a>
+          <a onclick="go('services')">Layanan</a>
+          <a onclick="go('contact')">Kontak</a>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Kontak</h4>
+          <p>📞 0812-xxxx-xxxx</p>
+          <p>✉️ umkm@mail.com</p>
+          <p>📍 Aceh, Indonesia</p>
+        </div>
+
+        <div class="footer-social">
+          <h4>Sosial Media</h4>
+          <div class="social-icons">
+            <span>📷 Instagram</span>
+            <span>📘 Facebook</span>
+            <span>🎵 TikTok</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Lapak Warga. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- WA -->
+  <div class="wa" onclick="cs()">💬</div>
+
+  <script>
+  </script>
+
+  <!-- MODAL -->
+  <div id="modal"
+    style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.8);align-items:center;justify-content:center;">
+    <div style="background:#111;padding:20px;border-radius:10px;text-align:center;">
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <button onclick="closeModal()">Tutup</button>
+    </div>
+  </div>
+
+
+</body>
+<script src="java.js" defer></script>
+
+</html>
